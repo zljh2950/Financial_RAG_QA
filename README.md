@@ -1,6 +1,6 @@
 # Financial_RAG_QA
 基于Qwen和LangChain的金融问答系统实战项目
-# 个人实战项目集锦 (Python & LLM)
+# 金融领域 LLM 应用实战 (Python & LLM)
 
 本仓库包含本人在学习转型技术路线期间，独立完成的实战项目核心代码。主要包含两个子项目：
 
