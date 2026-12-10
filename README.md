@@ -1,0 +1,2 @@
+# Financial_RAG_QA
+基于Qwen和LangChain的金融问答系统实战项目
